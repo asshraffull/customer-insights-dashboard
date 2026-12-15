@@ -1,0 +1,614 @@
+order_id,customer_id,segment,region,date,items,order_value_eur,channel
+5361,C0155,Budget,Gozo,2025-01-01,1,17.08,Online
+5442,C0192,Premium,Malta North,2025-01-03,9,129.54,Online
+5216,C0095,Student,Malta North,2025-01-04,1,19.78,In-store
+5400,C0172,Regular,Malta North,2025-01-04,3,48.57,In-store
+5128,C0053,Regular,Malta North,2025-01-05,1,13.23,App
+5212,C0093,Regular,Malta Central,2025-01-05,1,20.66,In-store
+5261,C0117,Budget,Gozo,2025-01-05,1,10.2,App
+5370,C0160,Student,Gozo,2025-01-05,1,5.59,In-store
+5332,C0145,Budget,Malta Central,2025-01-06,1,7.52,In-store
+5417,C0178,Regular,Malta North,2025-01-06,3,44.15,In-store
+5527,C0224,Student,Malta South,2025-01-06,1,18.57,In-store
+5604,C0256,Regular,Malta South,2025-01-06,1,26.57,In-store
+5053,C0022,Regular,Malta South,2025-01-07,2,31.23,App
+5225,C0100,Budget,Malta Central,2025-01-07,2,28.14,In-store
+5562,C0243,Student,Malta South,2025-01-07,2,30.98,In-store
+5031,C0015,Premium,Malta Central,2025-01-08,9,127.59,In-store
+5408,C0173,Regular,Malta South,2025-01-08,3,47.15,In-store
+5167,C0069,Budget,Malta North,2025-01-09,1,10.64,In-store
+5215,C0095,Student,Malta North,2025-01-09,2,39.62,App
+5384,C0166,Budget,Gozo,2025-01-09,1,21.93,App
+5396,C0171,Regular,Malta South,2025-01-09,4,66.96,Online
+5086,C0035,Regular,Malta North,2025-01-10,2,31.19,In-store
+5203,C0088,Budget,Malta South,2025-01-10,1,10.3,In-store
+5491,C0209,Budget,Malta Central,2025-01-10,1,13.25,In-store
+5537,C0231,Budget,Gozo,2025-01-10,1,15.31,Online
+5582,C0249,Regular,Malta North,2025-01-10,1,21.48,In-store
+5351,C0153,Regular,Malta North,2025-01-11,3,52.84,In-store
+5390,C0168,Regular,Gozo,2025-01-11,3,54.9,Online
+5536,C0231,Budget,Gozo,2025-01-11,1,22.71,In-store
+5575,C0245,Regular,Malta Central,2025-01-11,2,40.16,Online
+5603,C0255,Regular,Gozo,2025-01-11,1,16.46,Online
+5054,C0022,Regular,Malta South,2025-01-12,1,24.89,Online
+5135,C0055,Budget,Malta Central,2025-01-12,1,17.27,Online
+5338,C0147,Regular,Malta North,2025-01-12,1,19.99,Online
+5356,C0154,Premium,Malta Central,2025-01-12,4,65.14,App
+5460,C0199,Budget,Malta Central,2025-01-12,1,13.01,In-store
+5068,C0026,Premium,Malta Central,2025-01-13,6,92.79,Online
+5273,C0123,Premium,Malta North,2025-01-15,5,73.19,In-store
+5190,C0082,Regular,Malta Central,2025-01-17,2,28.85,In-store
+5009,C0006,Premium,Malta Central,2025-01-18,5,81.72,Online
+5387,C0167,Budget,Malta North,2025-01-18,1,5.36,Online
+5488,C0208,Regular,Malta North,2025-01-18,3,44.73,Online
+5254,C0114,Regular,Malta Central,2025-01-19,1,26.49,Online
+5567,C0243,Student,Malta South,2025-01-19,1,19.18,Online
+5388,C0167,Budget,Malta North,2025-01-20,1,12.21,Online
+5410,C0175,Regular,Gozo,2025-01-23,1,10.35,App
+5116,C0050,Budget,Gozo,2025-01-25,1,18.86,Online
+5289,C0131,Student,Gozo,2025-01-25,1,4.5,In-store
+5586,C0250,Budget,Malta Central,2025-01-25,1,12.12,In-store
+5025,C0012,Budget,Malta South,2025-01-26,1,5.38,In-store
+5075,C0029,Regular,Gozo,2025-01-26,1,23.47,In-store
+5494,C0211,Premium,Malta North,2025-01-26,5,75.88,In-store
+5304,C0135,Budget,Malta Central,2025-01-27,1,9.02,In-store
+5437,C0190,Premium,Malta North,2025-01-27,6,85.3,In-store
+5452,C0196,Budget,Malta Central,2025-01-27,1,11.85,App
+5042,C0019,Student,Gozo,2025-01-28,1,21.04,App
+5325,C0144,Premium,Malta South,2025-01-28,6,91.4,Online
+5499,C0214,Regular,Malta South,2025-01-28,2,30.78,In-store
+5559,C0241,Budget,Malta North,2025-01-28,1,8.9,In-store
+5302,C0135,Budget,Malta Central,2025-02-01,1,9.78,In-store
+5241,C0108,Regular,Malta Central,2025-02-02,2,34.04,App
+5570,C0244,Student,Gozo,2025-02-02,1,21.55,In-store
+5078,C0030,Regular,Malta South,2025-02-03,2,41.53,In-store
+5161,C0066,Budget,Malta North,2025-02-03,1,16.86,In-store
+5117,C0050,Budget,Gozo,2025-02-05,1,12.94,In-store
+5446,C0193,Budget,Malta South,2025-02-05,1,4.5,App
+5192,C0083,Budget,Malta North,2025-02-06,1,6.54,Online
+5251,C0113,Premium,Malta South,2025-02-06,11,166.52,Online
+5483,C0207,Student,Malta North,2025-02-06,1,15.62,In-store
+5585,C0249,Regular,Malta North,2025-02-06,2,41.18,In-store
+5605,C0256,Regular,Malta South,2025-02-06,1,24.47,App
+5107,C0046,Regular,Malta North,2025-02-08,1,21.99,In-store
+5422,C0182,Student,Malta North,2025-02-08,1,15.19,Online
+5457,C0196,Budget,Malta Central,2025-02-08,1,13.52,Online
+5265,C0118,Regular,Malta North,2025-02-09,3,45.12,App
+5404,C0173,Regular,Malta South,2025-02-09,2,37.11,App
+5256,C0115,Student,Malta North,2025-02-10,1,26.57,Online
+5108,C0047,Regular,Gozo,2025-02-12,3,45.88,In-store
+5147,C0062,Regular,Gozo,2025-02-12,3,53.26,App
+5380,C0165,Regular,Malta Central,2025-02-12,1,20.76,Online
+5429,C0185,Budget,Gozo,2025-02-12,1,19.95,Online
+5269,C0120,Regular,Malta North,2025-02-14,1,26.66,Online
+5436,C0189,Budget,Malta Central,2025-02-14,1,19.63,In-store
+5572,C0245,Regular,Malta Central,2025-02-14,1,20.61,Online
+5169,C0069,Budget,Malta North,2025-02-15,1,26.0,App
+5312,C0138,Premium,Malta Central,2025-02-15,5,70.81,In-store
+5514,C0220,Budget,Malta South,2025-02-15,1,13.58,In-store
+5034,C0016,Student,Malta North,2025-02-16,2,37.25,In-store
+5096,C0040,Budget,Malta Central,2025-02-16,1,23.47,In-store
+5475,C0205,Budget,Malta North,2025-02-16,1,14.0,Online
+5500,C0215,Budget,Malta South,2025-02-17,1,4.5,In-store
+5030,C0014,Premium,Malta North,2025-02-18,8,123.54,In-store
+5242,C0109,Premium,Malta Central,2025-02-18,7,100.56,In-store
+5357,C0155,Budget,Gozo,2025-02-18,1,7.26,In-store
+5392,C0169,Budget,Malta South,2025-02-18,1,6.17,In-store
+5517,C0221,Budget,Gozo,2025-02-18,1,20.0,In-store
+5080,C0032,Budget,Malta North,2025-02-19,1,11.92,Online
+5343,C0150,Student,Gozo,2025-02-19,1,14.02,In-store
+5496,C0211,Premium,Malta North,2025-02-21,4,59.48,In-store
+5240,C0108,Regular,Malta Central,2025-02-22,2,41.53,In-store
+5465,C0200,Student,Malta North,2025-02-24,1,26.56,Online
+5321,C0142,Regular,Malta North,2025-02-27,1,17.96,Online
+5595,C0252,Premium,Gozo,2025-03-02,7,107.9,App
+5019,C0010,Regular,Malta North,2025-03-03,2,30.78,In-store
+5097,C0040,Budget,Malta Central,2025-03-03,1,8.55,In-store
+5213,C0094,Regular,Malta South,2025-03-03,2,28.69,In-store
+5277,C0125,Premium,Malta North,2025-03-03,4,59.95,Online
+5100,C0042,Regular,Malta North,2025-03-04,1,24.05,App
+5218,C0096,Premium,Malta North,2025-03-05,7,108.12,Online
+5308,C0137,Regular,Gozo,2025-03-05,1,20.07,Online
+5037,C0017,Student,Gozo,2025-03-06,1,23.05,In-store
+5535,C0230,Budget,Malta South,2025-03-06,1,9.2,In-store
+5180,C0077,Student,Malta South,2025-03-08,1,20.66,In-store
+5229,C0102,Budget,Malta Central,2025-03-08,1,18.03,App
+5003,C0002,Regular,Malta South,2025-03-09,2,34.27,App
+5234,C0104,Premium,Malta North,2025-03-09,3,51.19,In-store
+5320,C0142,Regular,Malta North,2025-03-09,1,23.95,Online
+5358,C0155,Budget,Gozo,2025-03-09,1,9.22,Online
+5464,C0200,Student,Malta North,2025-03-09,1,19.03,Online
+5056,C0023,Budget,Malta North,2025-03-10,1,13.0,In-store
+5170,C0070,Regular,Malta Central,2025-03-10,2,31.51,In-store
+5456,C0196,Budget,Malta Central,2025-03-10,1,16.94,App
+5248,C0113,Premium,Malta South,2025-03-11,6,85.05,Online
+5032,C0015,Premium,Malta Central,2025-03-12,9,137.47,Online
+5062,C0024,Premium,Gozo,2025-03-12,4,69.25,In-store
+5498,C0213,Regular,Gozo,2025-03-12,1,25.66,In-store
+5059,C0023,Budget,Malta North,2025-03-13,1,20.86,Online
+5421,C0181,Regular,Malta South,2025-03-13,1,17.49,Online
+5335,C0146,Regular,Malta North,2025-03-14,2,32.04,Online
+5364,C0157,Budget,Gozo,2025-03-14,1,12.95,Online
+5016,C0008,Regular,Malta Central,2025-03-15,1,20.24,In-store
+5401,C0172,Regular,Malta North,2025-03-15,1,20.86,In-store
+5015,C0008,Regular,Malta Central,2025-03-16,2,32.25,In-store
+5551,C0238,Regular,Gozo,2025-03-17,4,64.37,Online
+5431,C0187,Regular,Gozo,2025-03-18,2,36.12,In-store
+5492,C0210,Regular,Malta South,2025-03-18,1,22.26,In-store
+5282,C0127,Premium,Malta South,2025-03-19,5,83.19,In-store
+5418,C0179,Budget,Malta South,2025-03-19,1,12.23,In-store
+5290,C0131,Student,Gozo,2025-03-20,1,25.25,App
+5131,C0054,Budget,Gozo,2025-03-21,2,28.34,In-store
+5168,C0069,Budget,Malta North,2025-03-21,1,17.23,In-store
+5556,C0240,Regular,Malta North,2025-03-21,2,38.79,Online
+5283,C0127,Premium,Malta South,2025-03-22,8,124.54,Online
+5473,C0203,Premium,Malta North,2025-03-24,6,84.35,In-store
+5194,C0084,Budget,Malta North,2025-03-25,1,18.14,In-store
+5219,C0096,Premium,Malta North,2025-03-25,7,105.19,Online
+5152,C0064,Premium,Malta North,2025-03-26,5,83.57,In-store
+5342,C0150,Student,Gozo,2025-03-26,1,17.12,In-store
+5545,C0236,Student,Malta Central,2025-03-26,1,25.48,In-store
+5407,C0173,Regular,Malta South,2025-03-28,3,46.79,Online
+5233,C0104,Premium,Malta North,2025-04-01,8,121.33,App
+5058,C0023,Budget,Malta North,2025-04-02,1,7.47,Online
+5337,C0147,Regular,Malta North,2025-04-02,1,20.69,Online
+5125,C0052,Budget,Malta Central,2025-04-03,1,4.5,Online
+5181,C0078,Regular,Gozo,2025-04-03,2,41.28,In-store
+5231,C0102,Budget,Malta Central,2025-04-03,1,4.5,In-store
+5336,C0147,Regular,Malta North,2025-04-03,3,42.49,Online
+5326,C0144,Premium,Malta South,2025-04-04,5,76.16,Online
+5236,C0105,Student,Malta North,2025-04-05,1,22.84,In-store
+5435,C0188,Regular,Gozo,2025-04-06,3,43.04,App
+5548,C0238,Regular,Gozo,2025-04-06,1,19.9,In-store
+5200,C0088,Budget,Malta South,2025-04-07,1,6.78,In-store
+5303,C0135,Budget,Malta Central,2025-04-07,1,19.29,In-store
+5386,C0166,Budget,Gozo,2025-04-07,1,14.78,In-store
+5413,C0176,Budget,Malta South,2025-04-07,1,7.27,In-store
+5146,C0061,Regular,Malta Central,2025-04-08,2,33.5,Online
+5608,C0259,Regular,Malta Central,2025-04-09,1,20.63,Online
+5001,C0001,Budget,Gozo,2025-04-10,1,13.15,Online
+5165,C0068,Premium,Malta Central,2025-04-10,7,102.93,In-store
+5371,C0161,Budget,Malta Central,2025-04-10,1,10.8,In-store
+5479,C0206,Regular,Malta South,2025-04-10,2,38.67,Online
+5352,C0153,Regular,Malta North,2025-04-11,2,32.21,App
+5134,C0055,Budget,Malta Central,2025-04-12,1,10.13,In-store
+5171,C0071,Regular,Malta Central,2025-04-13,4,56.18,In-store
+5561,C0242,Regular,Malta South,2025-04-13,2,37.76,In-store
+5070,C0027,Premium,Malta South,2025-04-14,4,67.17,App
+5403,C0173,Regular,Malta South,2025-04-14,1,9.12,In-store
+5195,C0085,Student,Malta North,2025-04-15,1,16.2,Online
+5226,C0100,Budget,Malta Central,2025-04-15,1,21.55,Online
+5374,C0163,Budget,Malta Central,2025-04-15,1,20.54,Online
+5528,C0225,Regular,Malta Central,2025-04-15,1,22.02,App
+5253,C0114,Regular,Malta Central,2025-04-16,1,20.96,In-store
+5354,C0154,Premium,Malta Central,2025-04-16,6,93.39,In-store
+5373,C0162,Regular,Malta South,2025-04-16,4,61.22,Online
+5196,C0086,Regular,Malta South,2025-04-18,1,14.88,In-store
+5362,C0155,Budget,Gozo,2025-04-18,1,10.98,Online
+5013,C0007,Regular,Malta South,2025-04-19,1,23.24,Online
+5178,C0075,Regular,Malta Central,2025-04-20,2,31.8,In-store
+5079,C0031,Student,Malta North,2025-04-21,1,25.35,App
+5359,C0155,Budget,Gozo,2025-04-21,1,19.58,In-store
+5184,C0079,Budget,Gozo,2025-04-22,1,6.98,Online
+5193,C0084,Budget,Malta North,2025-04-22,1,15.76,In-store
+5262,C0117,Budget,Gozo,2025-04-22,1,5.09,App
+5381,C0165,Regular,Malta Central,2025-04-23,2,34.83,In-store
+5476,C0205,Budget,Malta North,2025-04-23,1,13.52,In-store
+5538,C0231,Budget,Gozo,2025-04-23,1,15.81,In-store
+5186,C0080,Regular,Malta South,2025-04-24,2,32.56,In-store
+5264,C0118,Regular,Malta North,2025-04-24,2,36.55,In-store
+5610,C0260,Student,Gozo,2025-04-25,1,15.56,App
+5369,C0160,Student,Gozo,2025-04-27,1,26.2,In-store
+5507,C0217,Premium,Malta North,2025-04-27,5,81.28,Online
+5579,C0246,Student,Malta Central,2025-04-27,1,19.59,Online
+5348,C0152,Regular,Malta Central,2025-04-28,3,44.9,In-store
+5081,C0033,Premium,Malta Central,2025-05-01,7,111.01,App
+5501,C0215,Budget,Malta South,2025-05-01,1,10.51,In-store
+5314,C0139,Student,Gozo,2025-05-02,1,22.55,Online
+5347,C0152,Regular,Malta Central,2025-05-03,4,57.97,In-store
+5580,C0247,Regular,Malta Central,2025-05-03,2,29.97,In-store
+5593,C0251,Premium,Malta North,2025-05-03,5,73.07,In-store
+5330,C0145,Budget,Malta Central,2025-05-04,1,25.25,In-store
+5344,C0151,Regular,Malta North,2025-05-04,2,39.55,In-store
+5462,C0200,Student,Malta North,2025-05-04,1,15.39,Online
+5481,C0206,Regular,Malta South,2025-05-04,1,20.7,In-store
+5024,C0012,Budget,Malta South,2025-05-05,1,4.97,App
+5018,C0009,Budget,Gozo,2025-05-06,1,11.05,App
+5120,C0050,Budget,Gozo,2025-05-06,1,4.5,Online
+5121,C0051,Regular,Malta Central,2025-05-06,3,43.69,In-store
+5425,C0184,Student,Malta South,2025-05-07,1,12.47,Online
+5592,C0251,Premium,Malta North,2025-05-07,8,124.07,In-store
+5598,C0253,Regular,Malta Central,2025-05-07,1,16.67,In-store
+5426,C0184,Student,Malta South,2025-05-08,1,19.68,In-store
+5150,C0063,Budget,Malta Central,2025-05-09,1,8.12,App
+5406,C0173,Regular,Malta South,2025-05-09,1,23.78,App
+5268,C0119,Budget,Malta North,2025-05-10,1,11.03,In-store
+5281,C0127,Premium,Malta South,2025-05-10,7,99.34,Online
+5028,C0013,Budget,Malta North,2025-05-11,1,20.56,In-store
+5563,C0243,Student,Malta South,2025-05-11,1,20.16,In-store
+5035,C0016,Student,Malta North,2025-05-12,1,23.85,In-store
+5040,C0017,Student,Gozo,2025-05-12,2,28.66,App
+5082,C0033,Premium,Malta Central,2025-05-13,6,93.38,In-store
+5101,C0042,Regular,Malta North,2025-05-13,1,21.68,In-store
+5311,C0138,Premium,Malta Central,2025-05-13,4,61.64,In-store
+5201,C0088,Budget,Malta South,2025-05-14,1,12.14,In-store
+5482,C0207,Student,Malta North,2025-05-14,1,15.22,App
+5509,C0217,Premium,Malta North,2025-05-15,5,79.49,In-store
+5334,C0146,Regular,Malta North,2025-05-16,4,61.11,In-store
+5449,C0194,Regular,Malta Central,2025-05-16,2,39.52,In-store
+5455,C0196,Budget,Malta Central,2025-05-16,1,13.35,In-store
+5239,C0107,Regular,Malta North,2025-05-17,2,37.01,Online
+5296,C0132,Premium,Malta Central,2025-05-19,3,47.9,In-store
+5272,C0122,Budget,Malta South,2025-05-20,1,12.66,Online
+5613,C0260,Student,Gozo,2025-05-20,1,23.48,App
+5029,C0013,Budget,Malta North,2025-05-21,1,14.29,In-store
+5510,C0217,Premium,Malta North,2025-05-21,6,85.49,Online
+5310,C0138,Premium,Malta Central,2025-05-22,5,70.66,In-store
+5209,C0092,Student,Malta North,2025-05-23,1,18.52,App
+5228,C0102,Budget,Malta Central,2025-05-23,1,16.51,In-store
+5379,C0165,Regular,Malta Central,2025-05-24,3,42.57,Online
+5041,C0018,Budget,Malta North,2025-05-26,1,8.24,App
+5276,C0125,Premium,Malta North,2025-05-26,8,115.89,App
+5389,C0167,Budget,Malta North,2025-05-26,1,8.19,Online
+5508,C0217,Premium,Malta North,2025-05-26,2,33.0,In-store
+5274,C0123,Premium,Malta North,2025-05-27,9,138.26,Online
+5346,C0151,Regular,Malta North,2025-05-27,3,51.5,In-store
+5383,C0166,Budget,Gozo,2025-05-27,1,12.98,App
+5541,C0233,Budget,Malta Central,2025-05-27,1,17.91,App
+5011,C0007,Regular,Malta South,2025-05-28,1,22.11,Online
+5232,C0103,Regular,Malta South,2025-05-28,2,32.09,Online
+5375,C0163,Budget,Malta Central,2025-05-28,1,23.75,Online
+5077,C0029,Regular,Gozo,2025-06-01,3,43.78,In-store
+5345,C0151,Regular,Malta North,2025-06-01,2,36.15,In-store
+5036,C0016,Student,Malta North,2025-06-04,1,23.36,In-store
+5129,C0053,Regular,Malta North,2025-06-04,3,47.99,Online
+5179,C0076,Budget,Malta Central,2025-06-04,1,10.56,App
+5043,C0019,Student,Gozo,2025-06-05,1,27.95,In-store
+5046,C0020,Regular,Gozo,2025-06-05,2,41.01,In-store
+5083,C0033,Premium,Malta Central,2025-06-05,5,74.23,Online
+5291,C0131,Student,Gozo,2025-06-05,1,23.41,Online
+5315,C0140,Regular,Malta North,2025-06-05,2,31.2,In-store
+5153,C0065,Student,Malta Central,2025-06-06,1,25.61,App
+5008,C0006,Premium,Malta Central,2025-06-08,12,169.68,Online
+5279,C0127,Premium,Malta South,2025-06-08,6,92.6,Online
+5564,C0243,Student,Malta South,2025-06-09,1,20.86,In-store
+5554,C0240,Regular,Malta North,2025-06-10,1,24.37,Online
+5433,C0188,Regular,Gozo,2025-06-11,1,15.74,In-store
+5055,C0023,Budget,Malta North,2025-06-12,1,15.85,Online
+5098,C0040,Budget,Malta Central,2025-06-12,1,26.89,In-store
+5103,C0043,Regular,Gozo,2025-06-12,1,15.86,In-store
+5176,C0074,Student,Malta North,2025-06-12,1,21.32,In-store
+5341,C0149,Premium,Malta South,2025-06-12,3,55.28,Online
+5208,C0091,Student,Gozo,2025-06-13,1,23.83,In-store
+5267,C0119,Budget,Malta North,2025-06-13,1,18.7,Online
+5288,C0130,Regular,Malta Central,2025-06-14,2,38.02,In-store
+5366,C0158,Budget,Malta South,2025-06-14,1,16.0,App
+5416,C0177,Premium,Malta Central,2025-06-14,5,74.27,App
+5515,C0221,Budget,Gozo,2025-06-16,1,10.52,Online
+5577,C0246,Student,Malta Central,2025-06-17,2,33.76,In-store
+5257,C0115,Student,Malta North,2025-06-18,1,16.24,In-store
+5411,C0175,Regular,Gozo,2025-06-18,2,36.32,Online
+5441,C0191,Budget,Malta Central,2025-06-19,1,23.39,Online
+5038,C0017,Student,Gozo,2025-06-20,1,22.21,In-store
+5091,C0037,Regular,Malta North,2025-06-20,2,36.61,App
+5295,C0132,Premium,Malta Central,2025-06-20,7,106.91,In-store
+5331,C0145,Budget,Malta Central,2025-06-20,1,14.0,Online
+5415,C0177,Premium,Malta Central,2025-06-20,6,97.85,Online
+5245,C0111,Regular,Gozo,2025-06-21,2,40.27,In-store
+5430,C0186,Regular,Malta North,2025-06-21,2,30.49,In-store
+5484,C0207,Student,Malta North,2025-06-22,2,31.49,In-store
+5522,C0222,Budget,Malta Central,2025-06-23,1,19.18,Online
+5576,C0246,Student,Malta Central,2025-06-23,2,31.37,In-store
+5427,C0185,Budget,Gozo,2025-06-24,1,18.3,App
+5327,C0144,Premium,Malta South,2025-06-25,2,40.75,In-store
+5495,C0211,Premium,Malta North,2025-06-25,6,91.13,Online
+5513,C0220,Budget,Malta South,2025-06-25,1,23.67,In-store
+5149,C0063,Budget,Malta Central,2025-06-26,1,15.3,In-store
+5214,C0095,Student,Malta North,2025-06-27,1,13.09,App
+5521,C0222,Budget,Malta Central,2025-06-27,1,13.93,In-store
+5151,C0064,Premium,Malta North,2025-07-02,6,84.73,In-store
+5205,C0089,Budget,Malta North,2025-07-02,1,11.53,App
+5398,C0172,Regular,Malta North,2025-07-02,2,39.05,Online
+5566,C0243,Student,Malta South,2025-07-02,1,21.52,App
+5118,C0050,Budget,Gozo,2025-07-03,1,22.46,In-store
+5172,C0072,Budget,Malta Central,2025-07-03,1,19.41,In-store
+5329,C0145,Budget,Malta Central,2025-07-03,1,19.82,In-store
+5414,C0177,Premium,Malta Central,2025-07-03,7,98.41,Online
+5143,C0060,Premium,Malta North,2025-07-04,6,90.62,In-store
+5286,C0130,Regular,Malta Central,2025-07-04,4,62.45,In-store
+5014,C0008,Regular,Malta Central,2025-07-05,2,38.09,In-store
+5063,C0024,Premium,Gozo,2025-07-05,6,86.15,Online
+5071,C0027,Premium,Malta South,2025-07-05,6,84.2,Online
+5156,C0066,Budget,Malta North,2025-07-05,1,19.24,App
+5307,C0137,Regular,Gozo,2025-07-05,3,45.42,Online
+5581,C0248,Budget,Malta South,2025-07-06,1,6.88,Online
+5076,C0029,Regular,Gozo,2025-07-07,2,41.14,In-store
+5110,C0048,Premium,Malta Central,2025-07-07,2,35.75,In-store
+5057,C0023,Budget,Malta North,2025-07-08,1,17.88,In-store
+5154,C0065,Student,Malta Central,2025-07-08,1,11.2,Online
+5158,C0066,Budget,Malta North,2025-07-08,1,20.15,In-store
+5591,C0251,Premium,Malta North,2025-07-08,5,78.99,Online
+5490,C0208,Regular,Malta North,2025-07-09,3,45.34,App
+5444,C0192,Premium,Malta North,2025-07-10,7,111.88,Online
+5609,C0259,Regular,Malta Central,2025-07-10,1,21.98,In-store
+5157,C0066,Budget,Malta North,2025-07-11,1,6.52,In-store
+5199,C0088,Budget,Malta South,2025-07-11,1,8.49,Online
+5451,C0195,Regular,Malta South,2025-07-11,3,43.58,Online
+5546,C0237,Student,Malta South,2025-07-11,2,30.28,Online
+5123,C0052,Budget,Malta Central,2025-07-12,1,17.29,App
+5139,C0058,Budget,Malta North,2025-07-12,1,16.82,In-store
+5597,C0252,Premium,Gozo,2025-07-12,1,4.5,Online
+5022,C0011,Regular,Gozo,2025-07-13,3,43.37,In-store
+5173,C0072,Budget,Malta Central,2025-07-13,1,11.1,App
+5385,C0166,Budget,Gozo,2025-07-13,1,13.13,In-store
+5553,C0239,Student,Malta North,2025-07-13,1,21.37,Online
+5434,C0188,Regular,Gozo,2025-07-14,1,19.73,In-store
+5439,C0190,Premium,Malta North,2025-07-14,9,126.58,In-store
+5230,C0102,Budget,Malta Central,2025-07-15,1,19.86,App
+5085,C0035,Regular,Malta North,2025-07-16,2,34.45,Online
+5322,C0142,Regular,Malta North,2025-07-16,1,9.27,Online
+5463,C0200,Student,Malta North,2025-07-16,1,24.53,In-store
+5453,C0196,Budget,Malta Central,2025-07-17,1,21.19,In-store
+5284,C0128,Budget,Gozo,2025-07-18,1,6.38,In-store
+5511,C0218,Regular,Malta Central,2025-07-18,1,25.67,In-store
+5072,C0027,Premium,Malta South,2025-07-20,7,99.05,In-store
+5220,C0096,Premium,Malta North,2025-07-21,7,104.0,In-store
+5443,C0192,Premium,Malta North,2025-07-21,4,65.93,In-store
+5477,C0205,Budget,Malta North,2025-07-21,1,9.92,Online
+5503,C0215,Budget,Malta South,2025-07-21,1,13.99,In-store
+5033,C0015,Premium,Malta Central,2025-07-22,6,95.31,App
+5377,C0164,Budget,Malta North,2025-07-23,1,18.39,App
+5590,C0251,Premium,Malta North,2025-07-23,3,48.58,In-store
+5084,C0034,Regular,Malta Central,2025-07-24,3,45.89,In-store
+5207,C0090,Regular,Malta Central,2025-07-24,1,9.97,In-store
+5238,C0106,Budget,Malta Central,2025-07-24,1,16.28,App
+5367,C0159,Student,Malta Central,2025-07-24,1,21.95,Online
+5611,C0260,Student,Gozo,2025-07-25,1,24.43,In-store
+5489,C0208,Regular,Malta North,2025-07-26,2,33.17,In-store
+5155,C0065,Student,Malta Central,2025-07-27,1,12.41,In-store
+5402,C0172,Regular,Malta North,2025-08-01,1,13.06,In-store
+5363,C0156,Budget,Malta North,2025-08-02,1,13.54,In-store
+5587,C0250,Budget,Malta Central,2025-08-03,1,22.53,App
+5094,C0039,Regular,Gozo,2025-08-04,5,78.22,Online
+5109,C0047,Regular,Gozo,2025-08-04,1,16.55,In-store
+5382,C0165,Regular,Malta Central,2025-08-04,2,30.59,In-store
+5113,C0048,Premium,Malta Central,2025-08-05,3,49.87,Online
+5249,C0113,Premium,Malta South,2025-08-05,7,99.48,App
+5202,C0088,Budget,Malta South,2025-08-06,1,14.07,Online
+5305,C0136,Budget,Malta South,2025-08-06,1,18.53,Online
+5405,C0173,Regular,Malta South,2025-08-06,1,4.5,In-store
+5115,C0050,Budget,Gozo,2025-08-07,1,9.9,In-store
+5099,C0041,Budget,Malta South,2025-08-09,1,14.64,Online
+5104,C0044,Budget,Malta Central,2025-08-09,1,13.34,App
+5237,C0105,Student,Malta North,2025-08-09,1,14.46,In-store
+5258,C0115,Student,Malta North,2025-08-09,2,28.98,In-store
+5378,C0164,Budget,Malta North,2025-08-09,1,17.38,In-store
+5360,C0155,Budget,Gozo,2025-08-10,1,18.28,Online
+5552,C0239,Student,Malta North,2025-08-11,2,30.94,In-store
+5065,C0024,Premium,Gozo,2025-08-14,1,13.95,Online
+5137,C0056,Premium,Malta North,2025-08-14,5,72.41,In-store
+5148,C0062,Regular,Gozo,2025-08-14,3,50.88,App
+5122,C0052,Budget,Malta Central,2025-08-16,1,10.82,In-store
+5266,C0119,Budget,Malta North,2025-08-17,1,11.21,In-store
+5519,C0221,Budget,Gozo,2025-08-17,1,19.24,Online
+5050,C0022,Regular,Malta South,2025-08-18,1,27.96,In-store
+5285,C0129,Regular,Malta North,2025-08-18,1,25.28,In-store
+5606,C0257,Budget,Malta Central,2025-08-18,1,21.47,In-store
+5518,C0221,Budget,Gozo,2025-08-19,1,4.5,In-store
+5602,C0255,Regular,Gozo,2025-08-19,4,63.29,In-store
+5486,C0207,Student,Malta North,2025-08-20,1,9.19,In-store
+5568,C0244,Student,Gozo,2025-08-20,1,14.86,Online
+5020,C0010,Regular,Malta North,2025-08-21,1,26.25,App
+5557,C0241,Budget,Malta North,2025-08-23,1,18.12,Online
+5017,C0008,Regular,Malta Central,2025-08-24,2,39.46,In-store
+5064,C0024,Premium,Gozo,2025-08-24,6,90.75,In-store
+5247,C0112,Budget,Malta South,2025-08-24,1,4.69,In-store
+5395,C0170,Budget,Gozo,2025-08-24,1,13.03,App
+5480,C0206,Regular,Malta South,2025-08-26,3,43.94,Online
+5485,C0207,Student,Malta North,2025-08-27,1,16.91,Online
+5210,C0092,Student,Malta North,2025-08-28,1,21.1,Online
+5550,C0238,Regular,Gozo,2025-08-28,3,43.02,In-store
+5106,C0045,Budget,Gozo,2025-09-01,1,13.9,In-store
+5493,C0211,Premium,Malta North,2025-09-01,5,73.89,App
+5206,C0089,Budget,Malta North,2025-09-02,1,25.25,In-store
+5235,C0105,Student,Malta North,2025-09-03,1,14.99,In-store
+5002,C0001,Budget,Gozo,2025-09-04,1,9.44,In-store
+5144,C0061,Regular,Malta Central,2025-09-04,2,35.26,Online
+5298,C0134,Premium,Malta Central,2025-09-05,7,104.39,Online
+5461,C0200,Student,Malta North,2025-09-05,1,9.29,Online
+5255,C0114,Regular,Malta Central,2025-09-06,2,31.64,Online
+5119,C0050,Budget,Gozo,2025-09-07,1,11.14,Online
+5317,C0140,Regular,Malta North,2025-09-07,3,46.15,In-store
+5487,C0207,Student,Malta North,2025-09-07,1,21.63,App
+5440,C0191,Budget,Malta Central,2025-09-08,1,22.91,Online
+5197,C0087,Budget,Gozo,2025-09-09,1,14.99,Online
+5306,C0136,Budget,Malta South,2025-09-09,1,11.73,Online
+5376,C0163,Budget,Malta Central,2025-09-09,1,10.24,In-store
+5574,C0245,Regular,Malta Central,2025-09-09,3,43.6,App
+5397,C0172,Regular,Malta North,2025-09-10,3,42.47,In-store
+5469,C0202,Budget,Malta Central,2025-09-11,1,4.5,In-store
+5191,C0083,Budget,Malta North,2025-09-12,1,4.5,In-store
+5183,C0078,Regular,Gozo,2025-09-13,2,33.54,App
+5497,C0212,Budget,Gozo,2025-09-13,1,4.5,App
+5138,C0057,Regular,Gozo,2025-09-14,1,16.14,In-store
+5530,C0227,Regular,Malta North,2025-09-14,1,23.98,In-store
+5294,C0131,Student,Gozo,2025-09-15,1,17.57,Online
+5393,C0170,Budget,Gozo,2025-09-15,1,8.81,In-store
+5049,C0022,Regular,Malta South,2025-09-16,3,45.26,In-store
+5524,C0223,Regular,Malta South,2025-09-16,2,34.76,In-store
+5089,C0036,Regular,Gozo,2025-09-17,1,25.91,App
+5459,C0198,Regular,Malta North,2025-09-18,2,30.98,Online
+5543,C0234,Budget,Malta North,2025-09-18,1,15.49,Online
+5368,C0160,Student,Gozo,2025-09-19,1,21.62,In-store
+5450,C0195,Regular,Malta South,2025-09-19,2,32.0,In-store
+5182,C0078,Regular,Gozo,2025-09-21,2,41.42,In-store
+5467,C0201,Regular,Gozo,2025-09-22,2,31.0,Online
+5470,C0202,Budget,Malta Central,2025-09-22,1,19.66,Online
+5601,C0254,Budget,Gozo,2025-09-22,1,13.08,Online
+5448,C0194,Regular,Malta Central,2025-09-24,1,27.07,Online
+5090,C0037,Regular,Malta North,2025-09-25,1,4.5,In-store
+5259,C0116,Regular,Gozo,2025-09-25,1,21.7,Online
+5600,C0253,Regular,Malta Central,2025-09-25,2,30.76,In-store
+5424,C0183,Regular,Gozo,2025-09-26,2,33.75,In-store
+5136,C0056,Premium,Malta North,2025-09-27,9,128.21,App
+5223,C0099,Regular,Malta North,2025-09-27,2,32.45,App
+5458,C0197,Premium,Malta North,2025-09-27,9,126.88,In-store
+5095,C0039,Regular,Gozo,2025-09-28,3,50.42,App
+5204,C0089,Budget,Malta North,2025-10-01,1,11.61,App
+5349,C0152,Regular,Malta Central,2025-10-02,1,25.39,In-store
+5093,C0038,Student,Malta Central,2025-10-03,1,22.86,App
+5010,C0007,Regular,Malta South,2025-10-04,3,43.82,Online
+5132,C0054,Budget,Gozo,2025-10-04,1,12.94,In-store
+5211,C0092,Student,Malta North,2025-10-04,2,34.02,In-store
+5162,C0067,Budget,Gozo,2025-10-05,1,18.45,In-store
+5544,C0235,Budget,Gozo,2025-10-05,1,4.5,In-store
+5549,C0238,Regular,Gozo,2025-10-05,2,35.03,In-store
+5140,C0058,Budget,Malta North,2025-10-06,1,16.44,In-store
+5539,C0232,Budget,Malta Central,2025-10-06,1,20.96,In-store
+5412,C0175,Regular,Gozo,2025-10-08,2,33.64,In-store
+5534,C0229,Premium,Malta South,2025-10-09,9,130.15,In-store
+5185,C0080,Regular,Malta South,2025-10-10,2,39.89,In-store
+5292,C0131,Student,Gozo,2025-10-10,1,10.74,In-store
+5409,C0174,Budget,Gozo,2025-10-11,1,9.23,In-store
+5454,C0196,Budget,Malta Central,2025-10-11,1,7.45,In-store
+5252,C0114,Regular,Malta Central,2025-10-12,2,38.59,App
+5324,C0144,Premium,Malta South,2025-10-12,3,51.53,Online
+5365,C0158,Budget,Malta South,2025-10-12,1,16.25,In-store
+5594,C0251,Premium,Malta North,2025-10-12,9,130.56,In-store
+5124,C0052,Budget,Malta Central,2025-10-13,1,4.5,Online
+5188,C0081,Regular,Malta North,2025-10-13,1,24.84,In-store
+5313,C0139,Student,Gozo,2025-10-13,2,29.71,In-store
+5472,C0202,Budget,Malta Central,2025-10-13,1,4.5,App
+5596,C0252,Premium,Gozo,2025-10-13,3,45.86,In-store
+5612,C0260,Student,Gozo,2025-10-13,1,19.31,Online
+5027,C0013,Budget,Malta North,2025-10-15,1,16.03,Online
+5584,C0249,Regular,Malta North,2025-10-15,3,43.58,In-store
+5111,C0048,Premium,Malta Central,2025-10-16,7,111.25,In-store
+5260,C0117,Budget,Gozo,2025-10-16,1,21.55,In-store
+5350,C0153,Regular,Malta North,2025-10-16,1,26.76,App
+5069,C0027,Premium,Malta South,2025-10-17,2,32.8,In-store
+5012,C0007,Regular,Malta South,2025-10-18,1,4.97,In-store
+5333,C0146,Regular,Malta North,2025-10-18,1,5.98,In-store
+5126,C0052,Budget,Malta Central,2025-10-20,1,9.26,In-store
+5175,C0073,Regular,Malta South,2025-10-21,3,42.14,Online
+5532,C0229,Premium,Malta South,2025-10-21,6,95.88,In-store
+5301,C0135,Budget,Malta Central,2025-10-23,1,24.01,In-store
+5533,C0229,Premium,Malta South,2025-10-23,5,74.6,In-store
+5607,C0258,Budget,Malta North,2025-10-23,1,16.41,In-store
+5263,C0117,Budget,Gozo,2025-10-24,1,13.06,Online
+5114,C0049,Premium,Gozo,2025-10-25,6,96.6,In-store
+5227,C0101,Regular,Gozo,2025-10-25,2,41.04,In-store
+5520,C0221,Budget,Gozo,2025-10-25,1,20.44,In-store
+5270,C0120,Regular,Malta North,2025-10-26,1,10.48,Online
+5073,C0028,Regular,Malta North,2025-10-27,3,49.62,In-store
+5445,C0193,Budget,Malta South,2025-10-27,1,13.0,App
+5555,C0240,Regular,Malta North,2025-10-27,2,31.86,In-store
+5583,C0249,Regular,Malta North,2025-10-27,1,26.97,Online
+5061,C0024,Premium,Gozo,2025-10-28,4,56.24,In-store
+5142,C0059,Budget,Malta Central,2025-10-28,1,21.85,In-store
+5293,C0131,Student,Gozo,2025-11-01,1,23.34,In-store
+5471,C0202,Budget,Malta Central,2025-11-01,1,4.5,In-store
+5023,C0011,Regular,Gozo,2025-11-02,3,44.21,In-store
+5067,C0025,Budget,Malta South,2025-11-02,1,15.62,Online
+5105,C0044,Budget,Malta Central,2025-11-02,1,15.77,Online
+5198,C0088,Budget,Malta South,2025-11-03,1,18.08,Online
+5474,C0204,Budget,Malta North,2025-11-03,1,17.42,App
+5372,C0162,Regular,Malta South,2025-11-04,3,50.24,Online
+5558,C0241,Budget,Malta North,2025-11-04,1,7.5,Online
+5102,C0043,Regular,Gozo,2025-11-05,2,34.91,In-store
+5271,C0121,Regular,Malta South,2025-11-05,3,49.0,In-store
+5004,C0003,Premium,Gozo,2025-11-08,6,94.45,App
+5160,C0066,Budget,Malta North,2025-11-09,1,7.26,Online
+5531,C0228,Regular,Malta South,2025-11-09,1,24.03,In-store
+5565,C0243,Student,Malta South,2025-11-09,1,27.37,Online
+5039,C0017,Student,Gozo,2025-11-10,1,5.91,Online
+5145,C0061,Regular,Malta Central,2025-11-10,1,10.47,App
+5300,C0135,Budget,Malta Central,2025-11-10,1,23.63,Online
+5516,C0221,Budget,Gozo,2025-11-10,1,16.62,In-store
+5048,C0021,Student,Gozo,2025-11-11,2,28.62,In-store
+5478,C0205,Budget,Malta North,2025-11-12,1,16.31,In-store
+5560,C0242,Regular,Malta South,2025-11-12,2,38.75,Online
+5280,C0127,Premium,Malta South,2025-11-13,8,119.32,In-store
+5578,C0246,Student,Malta Central,2025-11-13,1,19.9,In-store
+5130,C0053,Regular,Malta North,2025-11-14,1,27.82,In-store
+5174,C0072,Budget,Malta Central,2025-11-15,1,11.07,Online
+5447,C0193,Budget,Malta South,2025-11-15,1,9.2,In-store
+5221,C0097,Regular,Malta North,2025-11-16,1,17.18,App
+5250,C0113,Premium,Malta South,2025-11-16,7,109.34,In-store
+5297,C0133,Regular,Malta Central,2025-11-17,3,53.81,Online
+5323,C0143,Student,Malta Central,2025-11-17,1,18.55,In-store
+5540,C0232,Budget,Malta Central,2025-11-18,1,18.71,App
+5159,C0066,Budget,Malta North,2025-11-19,1,16.25,Online
+5432,C0188,Regular,Gozo,2025-11-19,1,24.85,Online
+5005,C0004,Regular,Malta North,2025-11-20,3,48.01,App
+5088,C0036,Regular,Gozo,2025-11-21,3,42.66,In-store
+5164,C0068,Premium,Malta Central,2025-11-21,5,83.04,Online
+5588,C0251,Premium,Malta North,2025-11-21,6,88.8,App
+5066,C0025,Budget,Malta South,2025-11-23,1,11.49,In-store
+5287,C0130,Regular,Malta Central,2025-11-23,1,23.47,In-store
+5339,C0148,Budget,Malta South,2025-11-24,1,17.61,App
+5569,C0244,Student,Gozo,2025-11-25,1,11.96,In-store
+5399,C0172,Regular,Malta North,2025-11-26,1,21.69,Online
+5529,C0226,Budget,Malta Central,2025-11-26,1,19.28,In-store
+5007,C0006,Premium,Malta Central,2025-11-27,4,61.75,In-store
+5189,C0081,Regular,Malta North,2025-11-27,1,22.52,In-store
+5275,C0124,Regular,Gozo,2025-11-27,2,29.26,In-store
+5299,C0135,Budget,Malta Central,2025-11-28,1,22.34,In-store
+5246,C0112,Budget,Malta South,2025-12-01,1,24.13,In-store
+5573,C0245,Regular,Malta Central,2025-12-02,3,44.29,In-store
+5466,C0200,Student,Malta North,2025-12-03,1,25.99,In-store
+5163,C0068,Premium,Malta Central,2025-12-05,5,79.89,App
+5589,C0251,Premium,Malta North,2025-12-05,8,118.81,In-store
+5438,C0190,Premium,Malta North,2025-12-06,5,70.42,App
+5278,C0126,Regular,Malta South,2025-12-07,1,14.82,In-store
+5523,C0222,Budget,Malta Central,2025-12-07,1,13.47,Online
+5087,C0036,Regular,Gozo,2025-12-08,3,50.04,App
+5428,C0185,Budget,Gozo,2025-12-08,1,13.39,In-store
+5502,C0215,Budget,Malta South,2025-12-08,1,14.33,In-store
+5045,C0020,Regular,Gozo,2025-12-09,3,49.57,In-store
+5177,C0075,Regular,Malta Central,2025-12-09,1,26.69,App
+5187,C0080,Regular,Malta South,2025-12-09,3,44.12,Online
+5504,C0215,Budget,Malta South,2025-12-09,1,4.5,App
+5542,C0234,Budget,Malta North,2025-12-10,1,14.35,In-store
+5353,C0153,Regular,Malta North,2025-12-11,3,42.18,App
+5420,C0180,Budget,Gozo,2025-12-12,1,7.3,App
+5243,C0109,Premium,Malta Central,2025-12-13,6,92.15,In-store
+5047,C0021,Student,Gozo,2025-12-14,1,17.46,Online
+5051,C0022,Regular,Malta South,2025-12-14,2,34.68,In-store
+5060,C0023,Budget,Malta North,2025-12-14,1,20.22,In-store
+5423,C0182,Student,Malta North,2025-12-14,2,32.29,In-store
+5074,C0028,Regular,Malta North,2025-12-15,1,4.5,In-store
+5316,C0140,Regular,Malta North,2025-12-15,2,31.38,In-store
+5112,C0048,Premium,Malta Central,2025-12-16,6,96.83,In-store
+5222,C0098,Regular,Gozo,2025-12-16,2,31.06,In-store
+5525,C0223,Regular,Malta South,2025-12-16,1,27.38,In-store
+5318,C0140,Regular,Malta North,2025-12-17,2,32.6,In-store
+5419,C0180,Budget,Gozo,2025-12-17,1,16.56,Online
+5006,C0005,Regular,Malta North,2025-12-18,3,46.54,In-store
+5133,C0054,Budget,Gozo,2025-12-18,1,13.9,Online
+5512,C0219,Budget,Malta Central,2025-12-18,1,15.82,In-store
+5319,C0141,Regular,Malta Central,2025-12-19,1,27.25,In-store
+5394,C0170,Budget,Gozo,2025-12-19,1,4.5,Online
+5217,C0095,Student,Malta North,2025-12-20,1,18.91,Online
+5340,C0148,Budget,Malta South,2025-12-21,1,9.88,In-store
+5141,C0058,Budget,Malta North,2025-12-22,1,5.48,In-store
+5309,C0137,Regular,Gozo,2025-12-23,2,29.63,In-store
+5468,C0201,Regular,Gozo,2025-12-23,3,52.1,In-store
+5127,C0052,Budget,Malta Central,2025-12-24,1,8.25,Online
+5526,C0223,Regular,Malta South,2025-12-24,1,24.65,In-store
+5571,C0244,Student,Gozo,2025-12-24,1,11.41,In-store
+5021,C0010,Regular,Malta North,2025-12-25,3,46.85,Online
+5092,C0038,Student,Malta Central,2025-12-25,1,13.9,Online
+5166,C0069,Budget,Malta North,2025-12-25,1,22.04,Online
+5391,C0169,Budget,Malta South,2025-12-25,1,20.97,In-store
+5505,C0215,Budget,Malta South,2025-12-25,1,20.3,Online
+5044,C0019,Student,Gozo,2025-12-26,2,30.39,Online
+5052,C0022,Regular,Malta South,2025-12-26,2,39.39,Online
+5328,C0144,Premium,Malta South,2025-12-26,6,86.16,In-store
+5599,C0253,Regular,Malta Central,2025-12-26,3,50.14,In-store
+5026,C0012,Budget,Malta South,2025-12-27,1,7.77,In-store
+5244,C0110,Budget,Malta South,2025-12-27,1,22.26,App
+5355,C0154,Premium,Malta Central,2025-12-27,10,147.56,Online
+5506,C0216,Budget,Malta South,2025-12-27,1,17.29,In-store
+5224,C0100,Budget,Malta Central,2025-12-28,1,16.39,In-store
+5547,C0237,Student,Malta South,2025-12-28,1,27.59,Online
